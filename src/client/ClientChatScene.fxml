@@ -21,7 +21,7 @@
             </Label>
          </children>
       </AnchorPane>
-      <ScrollPane fx:id="sp_message" layoutX="24.0" layoutY="109.0" prefHeight="405.0" prefWidth="451.0">
+      <ScrollPane fx:id="sp_main" layoutX="24.0" layoutY="109.0" prefHeight="405.0" prefWidth="451.0">
          <content>
             <VBox fx:id="vbox_message" prefHeight="382.0" prefWidth="431.0" />
          </content>
